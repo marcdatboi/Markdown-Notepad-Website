@@ -1,0 +1,37 @@
+
+
+
+
+#typing-window {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+    
+
+    /* Debug */
+    /* border: 2px solid orange; */
+}
+
+/* Decor */
+#typing-window, #typing-window textarea {
+    background-color: #2c2c2c;
+    border-radius: 15px;
+}
+
+#typing-window textarea {
+    height: 100%;
+    width: 100%;
+    border: none;
+    padding: 0.5rem;
+    outline: none;
+    resize: none;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+    
+}
+
+#typing-window textarea::placeholder {
+    font-size: 1rem;
+    color: #999;
+}

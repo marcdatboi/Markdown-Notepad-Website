@@ -1,0 +1,41 @@
+
+
+
+
+:root {
+    --body-height: 1000px;
+}
+
+
+/* --- Body --- */
+body {
+    display: flex;
+    flex-direction: column;
+    height: var(--body-height);
+
+    /* Debug */
+    /* border: 2px solid red; */
+}
+
+/* Decor */
+body {
+    background-color: #171717;
+}
+
+body * {
+    color: white;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+
+/* --- Website Container --- */
+#website-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+    padding: 15px;
+    gap: 10px;
+}
